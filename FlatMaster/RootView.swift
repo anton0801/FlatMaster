@@ -37,7 +37,7 @@ struct MainTabView: View {
     @State private var selectedTab = 0
     
     var body: some View {
-        ZStack(alignment: .bottom) {
+        VStack(spacing: 0) {
             TabView(selection: $selectedTab) {
                 DashboardView()
                     .tag(0)
@@ -50,7 +50,6 @@ struct MainTabView: View {
                 SettingsView()
                     .tag(4)
             }
-            
             FMTabBar(selectedTab: $selectedTab, unreadCount: measurementStore.unreadCount)
         }
         .background(Color.bgPrimary.ignoresSafeArea())
