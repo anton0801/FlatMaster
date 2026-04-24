@@ -7,15 +7,55 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		8F5678582F9B944900E0B023 /* NotificationServiceExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8F5678512F9B944900E0B023 /* NotificationServiceExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8F5678602F9B945300E0B023 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 8F56785F2F9B945300E0B023 /* FirebaseMessaging */; };
 		8F5B488B2F9A33760028F941 /* codemagic.yaml in Resources */ = {isa = PBXBuildFile; fileRef = 8F5B488A2F9A336D0028F941 /* codemagic.yaml */; };
+		8F5B499E2F9B7F650028F941 /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = 8F5B499D2F9B7F650028F941 /* PostgREST */; };
+		8F5B49A02F9B7F650028F941 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 8F5B499F2F9B7F650028F941 /* Supabase */; };
+		8F5B49A32F9B7F7A0028F941 /* ConfettiSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = 8F5B49A22F9B7F7A0028F941 /* ConfettiSwiftUI */; };
+		8F5B49A62F9B7FAB0028F941 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 8F5B49A52F9B7FAB0028F941 /* FirebaseCore */; };
+		8F5B49A82F9B7FAB0028F941 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 8F5B49A72F9B7FAB0028F941 /* FirebaseMessaging */; };
+		8F5B49AB2F9B7FB90028F941 /* AppsFlyerLib in Frameworks */ = {isa = PBXBuildFile; productRef = 8F5B49AA2F9B7FB90028F941 /* AppsFlyerLib */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		8F5678562F9B944900E0B023 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8F67800C2F8A5A5A00BA1736 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8F5678502F9B944900E0B023;
+			remoteInfo = NotificationServiceExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8F5678592F9B944900E0B023 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				8F5678582F9B944900E0B023 /* NotificationServiceExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		8F5678512F9B944900E0B023 /* NotificationServiceExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NotificationServiceExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		8F5B488A2F9A336D0028F941 /* codemagic.yaml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = codemagic.yaml; sourceTree = "<group>"; };
 		8F6780142F8A5A5A00BA1736 /* FlatMaster.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FlatMaster.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		8F56785D2F9B944900E0B023 /* Exceptions for "NotificationServiceExtension" folder in "NotificationServiceExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8F5678502F9B944900E0B023 /* NotificationServiceExtension */;
+		};
 		8F6780462F8A5A8B00BA1736 /* Exceptions for "FlatMaster" folder in "FlatMaster" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
@@ -26,6 +66,14 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		8F5678522F9B944900E0B023 /* NotificationServiceExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8F56785D2F9B944900E0B023 /* Exceptions for "NotificationServiceExtension" folder in "NotificationServiceExtension" target */,
+			);
+			path = NotificationServiceExtension;
+			sourceTree = "<group>";
+		};
 		8F6780162F8A5A5A00BA1736 /* FlatMaster */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -37,21 +85,44 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		8F56784E2F9B944900E0B023 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F5678602F9B945300E0B023 /* FirebaseMessaging in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		8F6780112F8A5A5A00BA1736 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8F5B49A32F9B7F7A0028F941 /* ConfettiSwiftUI in Frameworks */,
+				8F5B49A02F9B7F650028F941 /* Supabase in Frameworks */,
+				8F5B49A82F9B7FAB0028F941 /* FirebaseMessaging in Frameworks */,
+				8F5B49A62F9B7FAB0028F941 /* FirebaseCore in Frameworks */,
+				8F5B499E2F9B7F650028F941 /* PostgREST in Frameworks */,
+				8F5B49AB2F9B7FB90028F941 /* AppsFlyerLib in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		8F56785E2F9B945300E0B023 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		8F67800B2F8A5A5A00BA1736 = {
 			isa = PBXGroup;
 			children = (
 				8F5B488A2F9A336D0028F941 /* codemagic.yaml */,
 				8F6780162F8A5A5A00BA1736 /* FlatMaster */,
+				8F5678522F9B944900E0B023 /* NotificationServiceExtension */,
+				8F56785E2F9B945300E0B023 /* Frameworks */,
 				8F6780152F8A5A5A00BA1736 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -60,6 +131,7 @@
 			isa = PBXGroup;
 			children = (
 				8F6780142F8A5A5A00BA1736 /* FlatMaster.app */,
+				8F5678512F9B944900E0B023 /* NotificationServiceExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -67,6 +139,29 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		8F5678502F9B944900E0B023 /* NotificationServiceExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8F56785C2F9B944900E0B023 /* Build configuration list for PBXNativeTarget "NotificationServiceExtension" */;
+			buildPhases = (
+				8F56784D2F9B944900E0B023 /* Sources */,
+				8F56784E2F9B944900E0B023 /* Frameworks */,
+				8F56784F2F9B944900E0B023 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8F5678522F9B944900E0B023 /* NotificationServiceExtension */,
+			);
+			name = NotificationServiceExtension;
+			packageProductDependencies = (
+				8F56785F2F9B945300E0B023 /* FirebaseMessaging */,
+			);
+			productName = NotificationServiceExtension;
+			productReference = 8F5678512F9B944900E0B023 /* NotificationServiceExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		8F6780132F8A5A5A00BA1736 /* FlatMaster */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 8F6780202F8A5A5C00BA1736 /* Build configuration list for PBXNativeTarget "FlatMaster" */;
@@ -74,16 +169,24 @@
 				8F6780102F8A5A5A00BA1736 /* Sources */,
 				8F6780112F8A5A5A00BA1736 /* Frameworks */,
 				8F6780122F8A5A5A00BA1736 /* Resources */,
+				8F5678592F9B944900E0B023 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				8F5678572F9B944900E0B023 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				8F6780162F8A5A5A00BA1736 /* FlatMaster */,
 			);
 			name = FlatMaster;
 			packageProductDependencies = (
+				8F5B499D2F9B7F650028F941 /* PostgREST */,
+				8F5B499F2F9B7F650028F941 /* Supabase */,
+				8F5B49A22F9B7F7A0028F941 /* ConfettiSwiftUI */,
+				8F5B49A52F9B7FAB0028F941 /* FirebaseCore */,
+				8F5B49A72F9B7FAB0028F941 /* FirebaseMessaging */,
+				8F5B49AA2F9B7FB90028F941 /* AppsFlyerLib */,
 			);
 			productName = FlatMaster;
 			productReference = 8F6780142F8A5A5A00BA1736 /* FlatMaster.app */;
@@ -99,6 +202,9 @@
 				LastSwiftUpdateCheck = 1640;
 				LastUpgradeCheck = 1640;
 				TargetAttributes = {
+					8F5678502F9B944900E0B023 = {
+						CreatedOnToolsVersion = 16.4;
+					};
 					8F6780132F8A5A5A00BA1736 = {
 						CreatedOnToolsVersion = 16.4;
 						LastSwiftMigration = 1640;
@@ -114,17 +220,31 @@
 			);
 			mainGroup = 8F67800B2F8A5A5A00BA1736;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8F5B499C2F9B7F650028F941 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+				8F5B49A12F9B7F7A0028F941 /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */,
+				8F5B49A42F9B7FAB0028F941 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				8F5B49A92F9B7FB90028F941 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8F6780152F8A5A5A00BA1736 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				8F6780132F8A5A5A00BA1736 /* FlatMaster */,
+				8F5678502F9B944900E0B023 /* NotificationServiceExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		8F56784F2F9B944900E0B023 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		8F6780122F8A5A5A00BA1736 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -136,6 +256,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		8F56784D2F9B944900E0B023 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		8F6780102F8A5A5A00BA1736 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -145,7 +272,76 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		8F5678572F9B944900E0B023 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8F5678502F9B944900E0B023 /* NotificationServiceExtension */;
+			targetProxy = 8F5678562F9B944900E0B023 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		8F56785A2F9B944900E0B023 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotificationServiceExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NotificationServiceExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fmaslat.FlatMaster.NotificationServiceExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8F56785B2F9B944900E0B023 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotificationServiceExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NotificationServiceExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fmaslat.FlatMaster.NotificationServiceExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		8F67801E2F8A5A5C00BA1736 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -275,6 +471,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "Flat Master";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use camera in this application";
 				INFOPLIST_KEY_NSMotionUsageDescription = "Flat Master uses device motion sensors to measure surface angles and detect deviations.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Flat Master uses tracking to show you relevant ads and measure app performance. This helps us improve the app and keep it free. You can change this permission anytime in Settings.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -289,7 +486,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.3;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.fmaslat.FlatMaster;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
@@ -319,6 +516,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "Flat Master";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use camera in this application";
 				INFOPLIST_KEY_NSMotionUsageDescription = "Flat Master uses device motion sensors to measure surface angles and detect deviations.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Flat Master uses tracking to show you relevant ads and measure app performance. This helps us improve the app and keep it free. You can change this permission anytime in Settings.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -333,7 +531,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.3;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.fmaslat.FlatMaster;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
@@ -350,6 +548,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		8F56785C2F9B944900E0B023 /* Build configuration list for PBXNativeTarget "NotificationServiceExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F56785A2F9B944900E0B023 /* Debug */,
+				8F56785B2F9B944900E0B023 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		8F67800F2F8A5A5A00BA1736 /* Build configuration list for PBXProject "FlatMaster" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -369,6 +576,79 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8F5B499C2F9B7F650028F941 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+		8F5B49A12F9B7F7A0028F941 /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/simibac/ConfettiSwiftUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.0;
+			};
+		};
+		8F5B49A42F9B7FAB0028F941 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.12.1;
+			};
+		};
+		8F5B49A92F9B7FB90028F941 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.18.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8F56785F2F9B945300E0B023 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8F5B49A42F9B7FAB0028F941 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		8F5B499D2F9B7F650028F941 /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8F5B499C2F9B7F650028F941 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		8F5B499F2F9B7F650028F941 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8F5B499C2F9B7F650028F941 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		8F5B49A22F9B7F7A0028F941 /* ConfettiSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8F5B49A12F9B7F7A0028F941 /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */;
+			productName = ConfettiSwiftUI;
+		};
+		8F5B49A52F9B7FAB0028F941 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8F5B49A42F9B7FAB0028F941 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		8F5B49A72F9B7FAB0028F941 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8F5B49A42F9B7FAB0028F941 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		8F5B49AA2F9B7FB90028F941 /* AppsFlyerLib */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8F5B49A92F9B7FB90028F941 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */;
+			productName = AppsFlyerLib;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8F67800C2F8A5A5A00BA1736 /* Project object */;
 }

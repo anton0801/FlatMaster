@@ -1,16 +1,14 @@
 import SwiftUI
 
 struct RootView: View {
-    @EnvironmentObject var appState: AppState
-    @EnvironmentObject var authViewModel: AuthViewModel
-    @State private var showSplash = true
+    
+    @StateObject private var appState = AppState()
+    @StateObject private var measurementStore = MeasurementStore()
+    @StateObject private var authViewModel = AuthViewModel()
     
     var body: some View {
         Group {
-            if showSplash {
-                SplashView()
-                    .transition(.opacity)
-            } else if !appState.hasCompletedOnboarding {
+            if !appState.hasCompletedOnboarding {
                 OnboardingView()
                     .transition(.opacity)
             } else if !authViewModel.isLoggedIn {
@@ -21,14 +19,12 @@ struct RootView: View {
                     .transition(.opacity)
             }
         }
-        .animation(.easeInOut(duration: 0.5), value: showSplash)
         .animation(.easeInOut(duration: 0.4), value: appState.hasCompletedOnboarding)
         .animation(.easeInOut(duration: 0.4), value: authViewModel.isLoggedIn)
-        .onAppear {
-            DispatchQueue.main.asyncAfter(deadline: .now() + 2.8) {
-                withAnimation { showSplash = false }
-            }
-        }
+        .environmentObject(appState)
+        .environmentObject(measurementStore)
+        .environmentObject(authViewModel)
+        .preferredColorScheme(appState.colorScheme)
     }
 }
 
