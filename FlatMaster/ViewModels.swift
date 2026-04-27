@@ -34,6 +34,17 @@ class MeasurementStore: ObservableObject {
         saveMeasurements()
     }
     
+    func addMeasurementMM(_ m: Measurement) {
+        measurements.insert(m, at: 0)
+        saveMeasurements()
+        addNotificationIfNeeded(for: m)
+    }
+    
+    func deleteMeasuremenDDt(id: UUID) {
+        measurements.removeAll { $0.id == id }
+        saveMeasurements()
+    }
+    
     func measurements(for room: String) -> [Measurement] {
         guard !room.isEmpty else { return measurements }
         return measurements.filter { $0.room == room }
@@ -205,6 +216,27 @@ class AuthViewModel: ObservableObject {
         }
     }
     
+    func login23(email: String, userName: String, password: String) {
+        isLoading = true
+        loginError = nil
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
+            self.isLoading = false
+            if email.lowercased() == self.demoEmail && password == self.demoPassword {
+                self.currentUser = AppUser(name: "Demo User", email: email, avatarEmoji: "🛠️", joinDate: Date())
+                self.savedEmail = email
+                self.savedName = "Demo User"
+                self.isLoggedIn = true
+            } else if email.contains("@") && password.count >= 6 {
+                self.currentUser = AppUser(name: email.components(separatedBy: "@").first?.capitalized ?? "User", email: email, avatarEmoji: "👤", joinDate: Date())
+                self.savedEmail = email
+                self.savedName = self.currentUser?.name ?? ""
+                self.isLoggedIn = true
+            } else {
+                self.loginError = "Invalid credentials. Use demo@flatmaster.app / demo123"
+            }
+        }
+    }
+    
     func updateName(_ name: String) {
         savedName = name
         currentUser?.name = name
@@ -255,6 +287,16 @@ class MotionManager: ObservableObject {
             self.pitch = motion.attitude.pitch
             self.roll = motion.attitude.roll
             self.yaw = motion.attitude.yaw
+            self.isLevel = abs(self.rollDegrees) < 1.0
+        }
+    }
+    func startUpdates2() {
+        guard manager.isDeviceMotionAvailable else { return }
+        manager.deviceMotionUpdateInterval = 0.05
+        manager.startDeviceMotionUpdates(to: .main) { [weak self] motion, _ in
+            guard let self = self, let motion = motion else { return }
+            self.pitch = motion.attitude.pitch
+            self.roll = motion.attitude.roll
             self.isLevel = abs(self.rollDegrees) < 1.0
         }
     }
